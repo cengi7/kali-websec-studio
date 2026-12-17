@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Kali WebSec Studio
+Comment=Yetkili web güvenlik değerlendirme paneli — salt-okunur, HTML raporlu
+Exec=sh -c 'cd "$(dirname "$1")" && python3 websec_studio.py' dummy %k
+Icon=security-high
+Terminal=false
+Categories=Network;Security;
+StartupNotify=true
