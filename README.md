@@ -4,6 +4,39 @@
 
 > ⚠️ **Yasal Uyarı:** Bu araç yalnızca **sahibi olduğunuz veya yazılı değerlendirme yetkiniz bulunan** hedeflerde kullanılmak üzere hazırlanmıştır. İzinsiz sistemlere uygulamak yasa dışıdır. Panel parola denemesi, kaba kuvvet, form/login POST'u veya exploit yapmaz; tüm dış istekler GET/HEAD ve tek bir `xmlrpc.php` `system.listMethods` POST'udur.
 
+## İndirme ve Doğrudan Çalıştırma (GitHub Releases)
+
+En son sürüm: **https://github.com/cengi7/kali-websec-studio/releases/latest**
+
+İki seçenek var:
+
+**A) Kurulumsuz tek dosya çalıştırma**
+
+```bash
+wget https://github.com/cengi7/kali-websec-studio/releases/latest/download/kali-websec-studio
+chmod +x kali-websec-studio
+./kali-websec-studio
+```
+
+> Tek dosya (~69 MB) Python, PyQt6 ve `requests` bileşenlerini içerir; Python kurulu olmayan Kali/Debian x86_64 sistemlerde de çalışır. (İsteğe bağlı Kali araçları — whatweb, sslscan, nmap — sistemde kuruluysa otomatik kullanılır.)
+
+**B) Arşiv + masaüstü kısayolu kurulumu**
+
+```bash
+wget https://github.com/cengi7/kali-websec-studio/releases/latest/download/kali-websec-studio-v1.0.0-linux-x86_64.tar.gz
+tar -xzf kali-websec-studio-v1.0.0-linux-x86_64.tar.gz
+cd kali-websec-studio-v1.0.0-linux-x86_64
+./install.sh
+```
+
+`install.sh` çalıştırılabilir dosyayı `~/.local/bin/kali-websec-studio` konumuna kurar, masaüstü kısayolu ve uygulama menüsü kaydını oluşturur. Ardından masaüstündeki **Kali WebSec Studio** simgesine tıklaman yeterli.
+
+İndirilen dosyanın bütünlüğünü `SHA256SUMS` ile doğrulayabilirsin:
+
+```bash
+sha256sum -c SHA256SUMS
+```
+
 ## Özellikler
 
 - **HTTP analizi:** durum kodu, yönlendirme zinciri, yanıt süresi, yanıt başlıkları
